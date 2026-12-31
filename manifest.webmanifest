@@ -1,0 +1,32 @@
+{
+  "name": "华师汕尾 · 习概冲刺台",
+  "short_name": "华师习概",
+  "description": "华南师范大学（汕尾校区）2026秋《习近平新时代中国特色社会主义思想概论》期末闭卷冲刺台：四套真题、提纲翻卡、刷题、100分模考。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f1ea",
+  "theme_color": "#7d1f2b",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
